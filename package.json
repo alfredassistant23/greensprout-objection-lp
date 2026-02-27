@@ -1,0 +1,9 @@
+{
+  "name": "greensprout-objection-lp",
+  "version": "1.0.0",
+  "description": "GreenSprout landing page with objection handling",
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "build": "echo 'Static site - no build needed'"
+  }
+}
